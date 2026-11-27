@@ -7,16 +7,15 @@ A free, responsive hotel website template built with TanStack Start, React, Type
 ## Features
 - Fully responsive (phone, tablet, desktop)
 - Home, rooms, room details, booking, about and contact pages
-- Admin page for managing the site
+- Booking flow and admin panel (demo: data is stored in the browser, no backend)
 - Reusable UI components (shadcn/ui)
 - Typed code and basic tests (Vitest)
 
-## Tech stack
-- TanStack Start + TanStack Router
-- React + TypeScript
-- Vite
-- Tailwind CSS
-- shadcn/ui
+## Before going live
+This template is a front-end starter. To use it for a real hotel you need to:
+- Connect the booking form to a backend or database (for example Supabase) and send email notifications.
+- Replace the demo admin password with real authentication.
+- Edit `src/lib/hotel.ts` with the real hotel name, rooms, prices and contact details.
 
 ## Getting started
 You need [Node.js](https://nodejs.org) 18 or newer.
@@ -32,6 +31,8 @@ You need [Node.js](https://nodejs.org) 18 or newer.
    ```
 4. Open the address shown in the terminal.
 
+5. (Optional) To use the admin page, copy .env.example to .env and set a password in it. This is for demo use only
+   
 ## Build for production
 ```bash
 npm run build
